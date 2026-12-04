@@ -154,7 +154,7 @@ jobs:
       - name: Nexus IQ Policy Evaluation
         continue-on-error: true
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/sonatype-lifecycle-scan-action@df7ed1b8e9a9fa59e5b11feb3aba566c27fda1cc # v0.2.3
+        uses: lfreleng-actions/sonatype-lifecycle-scan-action@e457b6bf235973c91888b7ab645593f635209875 # v0.3.0
         with:
           nexus_iq_server: ${{ env.NEXUS_IQ_SERVER }}
           nexus_iq_username: ${{ vars.NEXUS_IQ_USERNAME }}
