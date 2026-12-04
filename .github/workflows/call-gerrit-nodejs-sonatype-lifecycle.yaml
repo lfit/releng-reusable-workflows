@@ -81,7 +81,7 @@ jobs:
     steps:
       - name: "Build Node.js project"
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/node-build-action@5dfea1475bbdab0d10a64359ef4dc7a6b5cae873 # v0.4.1
+        uses: lfreleng-actions/node-build-action@27b4d3aa8482632673cb2497552f26d9d017533b # v0.4.2
 
   sonartype-lifecycle:
     name: "Sonatype Lifecycle Scan"
