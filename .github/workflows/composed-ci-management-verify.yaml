@@ -139,7 +139,7 @@ jobs:
     # use compose-packer-verify from the v0.4 series of
     # releng-reusable-workflows
     # yamllint disable-line rule:line-length
-    uses: lfit/releng-reusable-workflows/.github/workflows/compose-packer-verify.yaml@fc3aea6f1ec56737c3cdd8fe1c46cbbb7209394b # v0.11.1
+    uses: lfit/releng-reusable-workflows/.github/workflows/compose-packer-verify.yaml@7160acea1ed87afafe3f863f27f6bfd374e9ce19 # v0.12.0
     permissions:
       contents: read
     with:
