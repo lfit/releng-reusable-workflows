@@ -29,7 +29,7 @@ jobs:
   openssf-scorecard:
     name: "OpenSSF Scorecard"
     # yamllint disable-line rule:line-length
-    uses: lfreleng-actions/security-workflows/.github/workflows/openssf-scorecard.yaml@6edd9018efda10b7a429d0bb4658b5aa4bb2cd3f # v0.10.1
+    uses: lfreleng-actions/security-workflows/.github/workflows/openssf-scorecard.yaml@7068945721777165a83b8ddcda5e105f95c706fb # v0.11.0
     # The lane's scan job requests all four scopes, and a called job
     # cannot hold more than its caller grants. Keep id-token: write off
     # every other job: the Scorecard API rejects the results otherwise.
