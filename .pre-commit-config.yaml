@@ -101,7 +101,7 @@ repos:
       - id: codespell
 
   - repo: https://github.com/lfreleng-actions/gha-workflow-linter
-    rev: 80d9774094fc2ea3ae6bbb5bdf9dea7f40e8ff37  # frozen: v1.13.0
+    rev: 7e957200ffde5a46f6f8d2a8b94ac04064586617  # frozen: v1.14.0
     hooks:
       - id: gha-workflow-linter
 
