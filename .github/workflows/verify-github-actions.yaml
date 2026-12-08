@@ -24,6 +24,6 @@ jobs:
   verify:
     name: Verify
     # yamllint disable-line rule:line-length
-    uses: lfit/releng-reusable-workflows/.github/workflows/reuse-verify-github-actions.yaml@7160acea1ed87afafe3f863f27f6bfd374e9ce19 # v0.12.0
+    uses: lfreleng-actions/security-workflows/.github/workflows/action-pin-audit.yaml@7068945721777165a83b8ddcda5e105f95c706fb # v0.11.0
     permissions:
       contents: read
