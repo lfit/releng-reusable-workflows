@@ -80,7 +80,11 @@ jobs:
         run: |
           jjb_version="${JJB_VERSION:-6.4.3}"
           python -m pip install --upgrade pip
-          pip install jenkins-job-builder=="$jjb_version"
+          # PyYAML 6.0.5 keeps only the last of repeated "<<:" merge keys
+          # in a mapping, which global-jjb's templates rely on, so jobs
+          # lose defaults ("Missing parameter"). Remove once templates use
+          # "<<: [*a, *b]".
+          pip install jenkins-job-builder=="$jjb_version" "PyYAML<6.0.5"
           mkdir -p "${HOME}/.config/jenkins_jobs"
           cat << EOF > "${HOME}/.config/jenkins_jobs/jenkins_jobs.ini"
           [job_builder]
