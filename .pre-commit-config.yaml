@@ -52,7 +52,7 @@ repos:
         types: [yaml]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 38633d9dcfcefeec97cfd6ca7d3466f08dd696d4  # frozen: v0.17.7
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339  # frozen: v0.17.8
     hooks:
       - id: ruff
         files: ^(scripts|tests|custom_components)/.+\.py$
@@ -61,7 +61,7 @@ repos:
         files: ^(scripts|tests|custom_components)/.+\.py$
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: ad26ebfa797fcb9b8f83275937c1c1d6e126719c  # frozen: v2.4.1
+    rev: 43728187883193f21b390f1d150b9e4c032f167a  # frozen: v2.5.0
     hooks:
       - id: mypy
 
@@ -72,7 +72,7 @@ repos:
         files: "\\.(rst|md|markdown|mdown|mkdn)$"
 
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: a6564f5d57444e123433a5c9af733e3975c77229  # frozen: v0.11.0.1-1
+    rev: 8dc88d495a00d8777322d609d3bbeb32fe16bfda  # frozen: v0.12.0.1
     hooks:
       - id: shellcheck
 
@@ -101,7 +101,7 @@ repos:
       - id: codespell
 
   - repo: https://github.com/lfreleng-actions/gha-workflow-linter
-    rev: 7eb688357730fa2b4af178cf1a94fea5bf09a5b6  # frozen: v1.15.0
+    rev: 429636bd7e1772e7f92deb4e509a2031e6f4771b  # frozen: v1.16.0
     hooks:
       - id: gha-workflow-linter
 
